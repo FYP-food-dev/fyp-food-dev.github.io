@@ -88,6 +88,14 @@ projects:
     liveUrl: "https://arslan-food-share-hub-cz2a.vercel.app/"
     featured: true
 
+
+    - name: "PAL Academy Website"
+    description: "Developed and customized a live responsive educational website using HTML, CSS, and JavaScript, focusing on website structure, layout, and modern responsive design."
+    tags: [HTML5, CSS3, JavaScript, Responsive Design, Web Development]
+    repoUrl: "https://github.com/FYP-food-dev"
+    liveUrl: "https://palacademy.org"
+    featured: true
+
   - name: "IT Automation Scripts"
     description: "Developed Python scripts for system health checks, log parsing, and image processing to automate routine IT tasks."
     tags: [Python, Pillow, psutil]
