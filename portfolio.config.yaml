@@ -35,7 +35,8 @@ social:
   github:   "https://github.com/FYP-food-dev"
   linkedin: "https://linkedin.com/in/muhammad-arslan-781135440"
   twitter:  ""
-  website:  ""
+  website:   "https://palacademy.org"
+  foodApp:   "https://arslan-food-share-hub-cz2a.vercel.app/"
 
 # About Me
 about: |
@@ -71,11 +72,19 @@ experience:
       - Technical Communication
 
 # Projects
+# projects:
+#   - name: "Food Donation Platform"
+#     description: "A full-stack web application connecting donors with local charities to reduce food waste."
+#     tags: [Django, React, MySQL]
+#     repoUrl: "https://github.com/arslan-food-share-hub-cz2a.vercel.app/"
+#     featured: true
+# Projects
 projects:
-  - name: "Food Donation Platform"
-    description: "A full-stack web application connecting donors with local charities to reduce food waste."
-    tags: [Django, React, MySQL]
-    repoUrl: "https://github.com/FYP-food-dev"
+  - name: "Food Donation & Rescue Platform "
+    description: "A full-stack, role-based web application connecting food donors, receivers, and admin-verified riders to redistribute surplus food safely and efficiently."
+    tags: [Django, DRF, React, Vite, Tailwind CSS, MySQL, SQLite, JWT]
+    repoUrl: "https://github.com/FYP-food-dev/arslan-food-share-hub"
+    liveUrl: "https://arslan-food-share-hub-cz2a.vercel.app/"
     featured: true
 
   - name: "IT Automation Scripts"
@@ -84,11 +93,25 @@ projects:
     repoUrl: "https://github.com/FYP-food-dev"
     featured: true
 
+# # Education
+# education:
+#   - institution: "University of Punjab"
+#     degree: "BS in Information Technology"
+#     period: "2022 – 2026"
 # Education
 education:
   - institution: "University of Punjab"
     degree: "BS in Information Technology"
-    period: "2022 – 2026"
+    period: "2022 - 2026"
+    details: "Affiliation with Government Jinnah Islamia College Sialkot"
+
+  - institution: "Apex College Daska"
+    degree: "Intermediate in ICS (Physics)"
+    period: "2020 - 2022"
+
+  - institution: "Govt. High School, Jamke Cheema"
+    degree: "Matric (Biology)"
+    period: "2018 - 2020"
 
 # Certifications
 certifications:
