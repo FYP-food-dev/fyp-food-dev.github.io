@@ -35,8 +35,9 @@ social:
   github:   "https://github.com/FYP-food-dev"
   linkedin: "https://linkedin.com/in/muhammad-arslan-781135440"
   twitter:  ""
-  website:   "https://palacademy.org"
-  foodApp:   "https://arslan-food-share-hub-cz2a.vercel.app/"
+  websites:
+  - "https://palacademy.org"
+  - "https://arslan-food-share-hub-cz2a.vercel.app/"
 
 # About Me
 about: |
