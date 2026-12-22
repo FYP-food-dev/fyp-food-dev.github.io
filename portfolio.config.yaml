@@ -35,9 +35,8 @@ social:
   github:   "https://github.com/FYP-food-dev"
   linkedin: "https://linkedin.com/in/muhammad-arslan-781135440"
   twitter:  ""
-  websites:
-  - "https://palacademy.org"
-  - "https://arslan-food-share-hub-cz2a.vercel.app/"
+  websites: "https://palacademy.org"
+  websites: "https://arslan-food-share-hub-cz2a.vercel.app/"
 
 # About Me
 about: |
@@ -89,7 +88,7 @@ projects:
     featured: true
 
 
-    - name: "PAL Academy Website"
+  - name: "PAL Academy Website"
     description: "Developed and customized a live responsive educational website using HTML, CSS, and JavaScript, focusing on website structure, layout, and modern responsive design."
     tags: [HTML5, CSS3, JavaScript, Responsive Design, Web Development]
     repoUrl: "https://github.com/FYP-food-dev"
