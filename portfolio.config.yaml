@@ -84,6 +84,7 @@ projects:
     tags: [Django, DRF, React, Vite, Tailwind CSS, MySQL, SQLite, JWT]
     repoUrl: "https://github.com/FYP-food-dev/arslan-food-share-hub"
     liveUrl: "https://arslan-food-share-hub-cz2a.vercel.app/"
+    linkedinUrl: "https://www.linkedin.com/in/muhammad-arslan-781135440"
     featured: true
 
 
@@ -92,12 +93,14 @@ projects:
     tags: [HTML5, CSS3, JavaScript, Responsive Design, Web Development]
     repoUrl: "https://github.com/FYP-food-dev"
     liveUrl: "https://palacademy.org"
+    linkedinUrl: "https://www.linkedin.com/in/muhammad-arslan-781135440"
     featured: true
 
   - name: "IT Automation Scripts"
     description: "Developed Python scripts for system health checks, log parsing, and image processing to automate routine IT tasks."
     tags: [Python, Pillow, psutil]
     repoUrl: "https://github.com/FYP-food-dev"
+    linkedinUrl: "https://www.linkedin.com/in/muhammad-arslan-781135440"
     featured: true
 
 # # Education
